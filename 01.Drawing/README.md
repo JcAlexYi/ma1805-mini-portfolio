@@ -1,0 +1,2 @@
+I I drew the same logo as last year, but I used a more efficient way that required fewer lines of code.
+I processed the data for controlling the height and width all in one of each line, and I used an "if-else" statement.
