@@ -1,0 +1,2 @@
+I made some upgrades, and I used a more efficient way that required fewer lines of code.
+More shapes are appearing randomly, such as circle, triangle, and square. Their positions are all random, and their colors are random as well.
